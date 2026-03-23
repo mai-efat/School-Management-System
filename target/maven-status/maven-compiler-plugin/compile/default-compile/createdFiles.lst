@@ -1,0 +1,7 @@
+model\Student.class
+model\Teacher.class
+dao\StudentDAO.class
+main\Main.class
+database\DBConnection.class
+model\Person.class
+dao\TeacherDAO.class
